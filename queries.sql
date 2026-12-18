@@ -223,11 +223,11 @@ SELECT DISTINCT formateur FROM courses ;
 
 -- courses sans note
 SELECT * FROM courses WHERE note is null;
-+----+-----------------+---------------------------------+-----------+---------------+--------+---------------+--------+------+----------+-----------+------------------+--------+
-| id | titre           | description_courte              | formateur | niveau        | heures | categories_id | prix   | note | inscrits | etat      | date_publication | langue |
-+----+-----------------+---------------------------------+-----------+---------------+--------+---------------+--------+------+----------+-----------+------------------+--------+
-| 22 | Laravel         | Developpement avec Laravel      | Salma     | avance        |     30 |             1 | 300.00 | NULL |        0 | brouillon | NULL             | fr     |
-| 23 | Figma           | Apprendre Figma                 | Karim     | debutant      |     12 |             2 | 120.00 | NULL |        0 | brouillon | NULL             | ar     |
-| 24 | Ethical Hacking | Introduction au hacking ethique | Nadia     | avance        |     25 |             5 | 350.00 | NULL |        0 | brouillon | NULL             | en     |
-| 25 | Data Science    | Introduction a la Data Science  | Ahmed     | intermediaire |     28 |             6 | 400.00 | NULL |        0 | brouillon | NULL             | fr     |
-+----+-----------------+---------------------------------+-----------+---------------+--------+---------------+--------+------+----------+-----------+------------------+--------+
+-- +----+-----------------+---------------------------------+-----------+---------------+--------+---------------+--------+------+----------+-----------+------------------+--------+
+-- | id | titre           | description_courte              | formateur | niveau        | heures | categories_id | prix   | note | inscrits | etat      | date_publication | langue |
+-- +----+-----------------+---------------------------------+-----------+---------------+--------+---------------+--------+------+----------+-----------+------------------+--------+
+-- | 22 | Laravel         | Developpement avec Laravel      | Salma     | avance        |     30 |             1 | 300.00 | NULL |        0 | brouillon | NULL             | fr     |
+-- | 23 | Figma           | Apprendre Figma                 | Karim     | debutant      |     12 |             2 | 120.00 | NULL |        0 | brouillon | NULL             | ar     |
+-- | 24 | Ethical Hacking | Introduction au hacking ethique | Nadia     | avance        |     25 |             5 | 350.00 | NULL |        0 | brouillon | NULL             | en     |
+-- | 25 | Data Science    | Introduction a la Data Science  | Ahmed     | intermediaire |     28 |             6 | 400.00 | NULL |        0 | brouillon | NULL             | fr     |
+-- +----+-----------------+---------------------------------+-----------+---------------+--------+---------------+--------+------+----------+-----------+------------------+--------+

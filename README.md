@@ -14,7 +14,7 @@ Tout se fait en ligne de commande, dans un conteneur Docker.
 - dbdiagram.io ou draw.io (ERD)
  
 ## Structure du dépôt
- 
+|
 | Fichier | Rôle |
 |---|---|
 | `schema.sql` | Crée la base `skillnest` et les tables (DDL) |
